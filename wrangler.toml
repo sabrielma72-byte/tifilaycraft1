@@ -5,4 +5,4 @@ compatibility_date = "2026-06-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "tifilaycraft-db"
-database_id = "BURAYA_CLOUDFLARE_D1_ID_GELECEK"
+database_id = "f566a5d1-2c84-4b37-8b84-ae671c02ba14"
