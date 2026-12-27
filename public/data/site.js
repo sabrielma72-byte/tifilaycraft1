@@ -2,7 +2,7 @@
 window.SITE = {
   ip: "",          // örnek: "oyna.tifilaycraft.com"  (boşsa "IP yakında" yazar)
   open: false,     // sunucu açılınca true yap
-  discord: "discord.gg/p2KhCSaJxx",     // örnek: "https://discord.gg/davetkodu"
+  discord: "https://discord.gg/q25uaRbe",     // örnek: "https://discord.gg/davetkodu"
   tiktok: "https://www.tiktok.com/@otifilay",      // sunucunun TikTok hesabı
   founder: {
     name: "TİFİLAY",
