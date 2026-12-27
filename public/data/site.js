@@ -2,13 +2,13 @@
 window.SITE = {
   ip: "",          // örnek: "oyna.tifilaycraft.com"  (boşsa "IP yakında" yazar)
   open: false,     // sunucu açılınca true yap
-  discord: "",     // örnek: "https://discord.gg/davetkodu"
-  tiktok: "",      // sunucunun TikTok hesabı
+  discord: "discord.gg/p2KhCSaJxx",     // örnek: "https://discord.gg/davetkodu"
+  tiktok: "https://www.tiktok.com/@otifilay",      // sunucunun TikTok hesabı
   founder: {
     name: "TİFİLAY",
     title: "TifilayCraft Kurucusu",
-    note: "Kurucu hakkında bir iki cümlelik tanıtım yazısı buraya gelecek.",
+    note: "tifilay bey arka kapı gıcırdıyomu yağlayakmı ",
     photo: "/assets/img/kurucu.jpg",
-    tiktok: ""     // fotoğrafa tıklayınca açılır; boşsa sunucunun TikTok'u açılır
+    tiktok: "https://www.tiktok.com/@otifilay"     // fotoğrafa tıklayınca açılır; boşsa sunucunun TikTok'u açılır
   }
 };
