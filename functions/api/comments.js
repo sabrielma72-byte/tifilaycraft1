@@ -1,4 +1,5 @@
 import { json, fail, readBody, text, currentUser, limited } from '../_lib.js';
+import { options } from '../_content.js';
 
 const validNewsId = (id) => /^[a-z0-9-]{1,40}$/.test(id);
 
@@ -15,6 +16,8 @@ export async function onRequestGet({ request, env }) {
 export async function onRequestPost({ request, env }) {
   const user = await currentUser(env, request);
   if (!user) return fail('Yorum yazmak için giriş yapmalısın.', 401);
+
+  if (!user.is_admin && (await options(env)).comments === false) return fail('Yorumlar şu an kapalı.', 403);
 
   const body = await readBody(request);
   const newsId = text(body.news);

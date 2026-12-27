@@ -74,7 +74,7 @@ export async function currentUser(env, request) {
   if (!token) return null;
   return env.DB.prepare(
     `SELECT u.id, u.username, u.is_admin FROM sessions s JOIN users u ON u.id = s.user_id
-     WHERE s.token = ? AND s.expires_at > datetime('now')`,
+     WHERE s.token = ? AND u.banned = 0 AND s.expires_at > datetime('now')`,
   ).bind(await sha256(token)).first();
 }
 

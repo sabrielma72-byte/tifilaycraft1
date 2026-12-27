@@ -259,3 +259,21 @@ textarea {
   }
 }
 
+
+/* Yönetim paneli */
+.people small.yellow { color: #ffd23f; }
+.tabs { flex-wrap: wrap; }
+#admin-note { position: sticky; top: 0; background: var(--bg); padding-block: .5rem; z-index: 1; }
+#panel form, #panel .box { max-width: none; }
+.box { border: 1px solid var(--line); background: var(--panel); padding: 1rem; margin-bottom: .75rem; }
+.box input, .box textarea, .box select { background: var(--bg); }
+select { font: inherit; color: var(--text); background: var(--panel); border: 1px solid var(--line); border-radius: 4px; padding: .65rem .8rem; width: 100%; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: .75rem; }
+.row { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin-top: .75rem; }
+.row .grow { flex: 1; min-width: 160px; }
+label.check { display: flex; align-items: center; gap: .5rem; }
+label.check input { width: auto; }
+.thumb { width: 56px; height: 56px; object-fit: cover; border-radius: 4px; }
+.stat b { display: block; font: 700 2rem var(--head); }
+button.danger { color: #ff7b7e; }
+.badge { font-size: .75rem; border: 1px solid var(--line); border-radius: 3px; padding: 0 .4rem; }

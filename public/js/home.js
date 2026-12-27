@@ -1,5 +1,8 @@
-const { ip, open, founder, discord, tiktok } = window.SITE;
 const $ = (id) => document.getElementById(id);
+const external = { target: '_blank', rel: 'noopener noreferrer' };
+
+contentReady.then((content) => {
+const { ip, open, founder, discord, tiktok } = content.site ?? window.SITE;
 
 $('ip').textContent = ip || 'Şuanlık Kapalıyız King';
 $('copy').disabled = !ip;
@@ -15,8 +18,6 @@ $('copy').onclick = async () => {
 $('status').textContent = open ? 'Sunucu açık' : 'Sunucu şu an kapalı';
 $('status').classList.toggle('open', open);
 
-const external = { target: '_blank', rel: 'noopener noreferrer' };
-
 $('founder-photo').src = founder.photo;
 $('founder-photo').alt = founder.name;
 $('founder-name').textContent = founder.name;
@@ -27,7 +28,7 @@ if (founderUrl) Object.assign($('founder-link'), { href: founderUrl, title: 'Tik
 if (discord) Object.assign($('discord'), { href: discord, hidden: false });
 if (tiktok) Object.assign($('tiktok'), { href: tiktok, hidden: false });
 
-for (const person of window.PEOPLE) {
+for (const person of content.people ?? window.PEOPLE) {
   const picture = person.avatar
     ? el('img', { src: person.avatar, alt: person.name, loading: 'lazy' })
     : person.name.charAt(0).toLocaleUpperCase('tr');
@@ -43,6 +44,7 @@ for (const person of window.PEOPLE) {
     )),
   );
 }
+});
 
 const form = $('feedback');
 userReady.then((user) => { if (user) $('name-field').hidden = true; });

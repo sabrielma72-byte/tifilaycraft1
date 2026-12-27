@@ -12,5 +12,7 @@ export async function onRequestPost({ request, env }) {
   const { hash } = await hashPassword(password, user?.password_salt ?? '00'.repeat(16));
   if (!user || !safeEqual(hash, user.password_hash)) return fail('Kullanıcı adı veya şifre hatalı.', 401);
 
+  if (user.banned) return fail('Bu hesap yasaklanmış.', 403);
+
   return json({ username: user.username }, 200, { 'Set-Cookie': await createSession(env, request, user.id) });
 }

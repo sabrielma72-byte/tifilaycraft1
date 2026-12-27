@@ -1,6 +1,8 @@
 import { json, fail, readBody, text, hashPassword, createSession, limited } from '../_lib.js';
+import { options } from '../_content.js';
 
 export async function onRequestPost({ request, env }) {
+  if ((await options(env)).registration === false) return fail('Yeni kayıtlar şu an kapalı.', 403);
   const body = await readBody(request);
   const username = text(body.username);
   const password = typeof body.password === 'string' ? body.password : '';

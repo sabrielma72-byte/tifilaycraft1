@@ -59,9 +59,9 @@ function commentBox(item, user) {
   return details;
 }
 
-userReady.then((user) => {
+Promise.all([userReady, contentReady]).then(([user, content]) => {
   const root = document.getElementById('issues');
-  for (const item of window.NEWS) {
+  for (const item of content.news ?? window.NEWS) {
     root.append(el('article', { className: 'issue', id: item.id },
       el('h3', { textContent: item.title }),
       el('time', { dateTime: item.date, textContent: day(item.date) }),
