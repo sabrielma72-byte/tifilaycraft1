@@ -4,7 +4,7 @@
 // tiktok: tam adres, örnek "https://www.tiktok.com/@kullaniciadi"
 window.PEOPLE = [
   { name: "The_Apple", title: "Elma", color: "red", avatar: "", tiktok: "https://www.tiktok.com/@the_apple.1" },
-  { name: "Swoxy", title: "Best Rehber", color: "green", avatar: "", tiktok: "" },
+  { name: "Swoxy", title: "Best Rehber", color: "green", avatar: "", tiktok: "https://www.tiktok.com/@osmantlha" },
   { name: "Denizpashat", title: "", color: "", avatar: "", tiktok: "" },
   { name: "Zypherx4", title: "Best Rehber", color: "green", avatar: "", tiktok: "" },
   { name: "Brnos", title: "", color: "", avatar: "", tiktok: "" },
