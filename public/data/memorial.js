@@ -3,7 +3,7 @@
 // avatar: fotoğrafı public/assets/avatars/ klasörüne koy, örnek "/assets/avatars/ali.jpg"
 // tiktok: tam adres, örnek "https://www.tiktok.com/@kullaniciadi"
 window.PEOPLE = [
-  { name: "The_Apple", title: "Elma", color: "red", avatar: "", tiktok: "" },
+  { name: "The_Apple", title: "Elma", color: "red", avatar: "", tiktok: "https://www.tiktok.com/@the_apple.1" },
   { name: "Swoxy", title: "Best Rehber", color: "green", avatar: "", tiktok: "" },
   { name: "Denizpashat", title: "", color: "", avatar: "", tiktok: "" },
   { name: "Zypherx4", title: "Best Rehber", color: "green", avatar: "", tiktok: "" },
