@@ -9,6 +9,6 @@ export async function onRequest({ request, next }) {
     return await next();
   } catch (error) {
     console.error(error);
-    return fail('Sunucuda bir hata oluştu. Lütfen tekrar dene.', 500);
+    return fail('Hata: ' + error.message, 500);
   }
 }
