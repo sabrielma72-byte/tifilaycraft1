@@ -1,7 +1,7 @@
 const { ip, open, founder, discord, tiktok } = window.SITE;
 const $ = (id) => document.getElementById(id);
 
-$('ip').textContent = ip || 'IP yakında';
+$('ip').textContent = ip || 'Şuanlık Kapalıyız King';
 $('copy').disabled = !ip;
 $('copy').onclick = async () => {
   try {
