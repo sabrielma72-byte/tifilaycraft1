@@ -32,10 +32,10 @@ userReady.then((user) => {
     el('span', { textContent: user.username }),
     user.admin && el('a', { className: 'btn', href: '/yonetim', textContent: 'Yönetim' }),
     out,
-    
+  );
+});
+
 // Beta uyarı şeridi (kaldırmak için bu bölümü sil)
 const beta = el('div', { textContent: '⚠️ BETA: Sitemiz şu anlık beta aşamasındadır ⚠️' });
 beta.style.cssText = 'background:#ff073a;color:#fff;text-align:center;font-weight:800;padding:10px 16px;letter-spacing:.5px;text-shadow:0 0 6px #fff,0 0 12px #ffb3c1;box-shadow:0 0 10px #ff073a,0 0 28px #ff073a';
 document.body.prepend(beta);
-  );
-});
