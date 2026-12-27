@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TifilayCraft</title>
+  <meta name="description" content="TifilayCraft Minecraft sunucusunun topluluk sitesi.">
+  <link rel="icon" href="/assets/img/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="">TifilayCraft</a>
+      <nav>
+        <a href="/" aria-current="page">Ana Sayfa</a>
+        <a href="/haberler">Haberler</a>
+      </nav>
+      <div class="account">
+        <a class="btn" href="/giris">Giriş yap</a>
+        <a class="btn primary" href="/giris#kayit">Kayıt ol</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="hero">
+      <div>
+        <h1>TifilayCraft</h1>
+        <p class="muted">Minecraft sunucumuzun ve topluluğumuzun buluşma yeri.</p>
+        <div class="ip"><code id="ip"></code><button id="copy" type="button">Kopyala</button></div>
+        <p class="status" id="status"></p>
+        <div class="social">
+          <a class="btn" id="discord" target="_blank" rel="noopener noreferrer" hidden>Discord sunucumuz</a>
+          <a class="btn" id="tiktok" target="_blank" rel="noopener noreferrer" hidden>TikTok hesabımız</a>
+        </div>
+      </div>
+      <img src="/assets/img/logo.webp" alt="TifilayCraft logosu" width="260" height="260">
+      <img class="apple one" src="/assets/img/elma.svg" alt="">
+      <img class="apple two" src="/assets/img/elma.svg" alt="">
+    </div>
+
+    <section>
+      <h2>Kurucu</h2>
+      <div class="founder">
+        <a id="founder-link" target="_blank" rel="noopener noreferrer"><img id="founder-photo" alt=""></a>
+        <div>
+          <h3 id="founder-name"></h3>
+          <p class="role" id="founder-title"></p>
+          <p id="founder-note"></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Topluluğun Sevilenleri</h2>
+      <ul class="people" id="people"></ul>
+    </section>
+
+    <section id="geri-bildirim">
+      <h2>Geri bildirim</h2>
+      <form id="feedback">
+        <label id="name-field">Adın (isteğe bağlı)<input name="name" maxlength="32"></label>
+        <label>Mesajın<textarea name="message" required minlength="5" maxlength="1000"></textarea></label>
+        <input class="trap" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button class="primary">Gönder</button>
+        <p class="note" id="feedback-note" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap">TifilayCraft topluluk sitesi. Mojang veya Microsoft ile bağlantılı değildir.</div></footer>
+  <script src="/data/site.js"></script>
+  <script src="/data/memorial.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

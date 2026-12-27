@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giriş | TifilayCraft</title>
+  <meta name="description" content="TifilayCraft Minecraft sunucusunun topluluk sitesi.">
+  <link rel="icon" href="/assets/img/favicon.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/img/logo.webp" alt="">TifilayCraft</a>
+      <nav>
+        <a href="/">Ana Sayfa</a>
+        <a href="/haberler">Haberler</a>
+      </nav>
+      <div class="account">
+        <a class="btn" href="/giris">Giriş yap</a>
+        <a class="btn primary" href="/giris#kayit">Kayıt ol</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="auth">
+      <div class="tabs">
+        <button type="button" id="tab-login">Giriş yap</button>
+        <button type="button" id="tab-register">Kayıt ol</button>
+      </div>
+      <h2 id="auth-title" style="margin:1.5rem 0 0">Giriş yap</h2>
+      <p class="muted" id="register-hint" hidden>Güvenliğin için Minecraft veya e-posta şifreni burada kullanma.</p>
+      <form id="auth-form">
+        <label>Kullanıcı adı<input name="username" required minlength="3" maxlength="16" autocomplete="username"></label>
+        <label>Şifre (en az 8 karakter)<input name="password" type="password" required minlength="8" maxlength="128"></label>
+        <button class="primary">Giriş yap</button>
+        <p class="note" id="auth-note" role="alert"></p>
+      </form>
+    </section>
+  </main>
+  <footer><div class="wrap">TifilayCraft topluluk sitesi. Mojang veya Microsoft ile bağlantılı değildir.</div></footer>
+  <script src="/js/common.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
