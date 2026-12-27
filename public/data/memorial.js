@@ -7,7 +7,7 @@ window.PEOPLE = [
   { name: "Swoxy", title: "Best Rehber", color: "green", avatar: "", tiktok: "https://www.tiktok.com/@osmantlha" },
   { name: "Denizpashat", title: "", color: "", avatar: "", tiktok: "https://www.tiktok.com/@denizpashat" },
   { name: "Zypherx4", title: "Best Rehber", color: "green", avatar: "", tiktok: "https://www.tiktok.com/@zypherxx4" },
-  { name: "Brnos", title: "", color: "", avatar: "", tiktok: "" },
+  { name: "Brnos", title: "", color: "", avatar: "", tiktok: "https://www.tiktok.com/@tifilaycraftfan1" },
   { name: "Muhtar", title: "", color: "", avatar: "", tiktok: "" },
   { name: "MCFTosminyum", title: "", color: "", avatar: "", tiktok: "" },
   { name: "YusufX54", title: "", color: "", avatar: "", tiktok: "https://www.tiktok.com/@yusufx54_48250" },
