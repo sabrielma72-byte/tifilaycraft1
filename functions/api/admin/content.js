@@ -2,7 +2,7 @@ import { json, fail, readBody } from '../../_lib.js';
 import { readContent, cleaners } from '../../_content.js';
 import { log } from '../../_log.js';
 
-const names = { site: 'site ayarları', options: 'duyuru ve izinler', people: 'oyuncu listesi', news: 'haberler' };
+const names = { site: 'site ayarları', options: 'duyuru ve izinler', people: 'oyuncu listesi', news: 'haberler', about: 'hakkında sayfası' };
 
 export async function onRequestGet({ env }) {
   return json(await readContent(env));

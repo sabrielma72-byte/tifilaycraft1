@@ -31,6 +31,7 @@ const current = (key) => structuredClone(store.data[key] ?? {
   site: window.SITE,
   people: window.PEOPLE,
   news: window.NEWS,
+  about: { text: window.ABOUT },
   options: { banner: { on: true, text: DEFAULT_BANNER }, registration: true, comments: true },
 }[key]);
 
@@ -222,6 +223,16 @@ const views = {
       el('div', { className: 'row' }, button('Duyuru ve izinleri kaydet', () => save('options', {
         banner: { on: bannerOn.checked, text: bannerText.value }, registration: registration.checked, comments: comments.checked,
       }), 'primary')),
+    ];
+  },
+
+  async 'Hakkında'() {
+    const body = area(current('about').text);
+    body.rows = 14;
+    body.maxLength = 5000;
+    return [
+      el('div', { className: 'box' }, field('Web Sitesi Hakkında sayfasının yazısı', body)),
+      el('div', { className: 'row' }, button('Kaydet', () => save('about', { text: body.value }), 'primary')),
     ];
   },
 

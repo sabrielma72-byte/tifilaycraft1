@@ -35,6 +35,11 @@ userReady.then((user) => {
   );
 });
 
+// Üst menüdeki Hakkında bağlantısı (tüm sayfalarda)
+const aboutLink = el('a', { href: '/hakkinda', textContent: 'Hakkında' });
+if (location.pathname.startsWith('/hakkinda')) aboutLink.setAttribute('aria-current', 'page');
+document.querySelector('nav').append(aboutLink);
+
 // Panelden düzenlenen içerik; alınamazsa public/data dosyaları kullanılır
 const contentReady = api('content').catch(() => ({}));
 const DEFAULT_BANNER = '⚠️ BETA: Sitemiz şu anlık beta aşamasındadır ⚠️';

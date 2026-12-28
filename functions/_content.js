@@ -54,6 +54,11 @@ export const cleaners = {
     registration: v.registration !== false,
     comments: v.comments !== false,
   }),
+  about: (v = {}) => {
+    const body = str(v.text, 5000);
+    if (!body) throw new Error('Yazı boş olamaz.');
+    return { text: body };
+  },
   people: (v) => list(v, 200, (p) => {
     const name = str(p.name, 40);
     if (!name) throw new Error('Oyuncu adı boş olamaz.');
